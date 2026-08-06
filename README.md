@@ -1,0 +1,1 @@
+This project demonstrate the implementation and benefits of smart lighting control systems integrated with occupancy detection,  mainly focusing on energy efficiency, cost savings, and enhanced user experience in various environments. 
