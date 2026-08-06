@@ -1,0 +1,17 @@
+OBJECT REFLECTION
+	When an object comes in front of the sensor, the infrared light reflects off the object and is detected by the photodiode or phototransistor.
+
+SIGNAL GENERATION
+	The sensor processes the amount of reflected light. A built-in comparator (in most IR sensors) converts this information intoa digital signal—either HIGH (1) or LOW (0)—based on whether an object is detected or not.
+
+OUTPUT SIGNAL
+	The output PIN of IR sensor gives digital signal (HIGH/LOW) or an analog signal (voltage corresponding to the distance).
+
+DIGITAL OUTPUT
+  The IR sensor's output pin is connected to one of the Arduino's digital input pins (e.g., pin 7).
+  When the sensor detects an object, it sends a HIGH signal (5V) to the Arduino. If no object is detected, it sends a LOW signal (0V).
+
+ANALOG OUTPUT
+Some IR sensors output an analog signal (voltage) proportional to the distance of the detected object.
+This output is connected to one of the Arduino's analog input pins. Arduino reads the voltage and converts it to a numerical value ranging from 0V to 5V.
+
